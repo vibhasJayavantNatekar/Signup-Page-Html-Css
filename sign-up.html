@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+        * {
+            font-family: "Poppins", serif;
+            font-weight: 600;
+            font-style: normal
+        }
+
+        #Sign-Up {
+
+            border: 2px solid green;
+            width: 300px;
+            margin: auto;
+            margin-top: 15%;
+            margin-bottom: 0px;
+            height: 370px;
+            border-radius: 30px;
+
+
+
+        }
+
+        #Sign-Up div h1  ,#Sign-Up div h6{
+            
+            text-align: center;
+        }
+
+        #Sign-Up div h1 
+        {
+            color: rgb(255, 136, 0);
+            margin-bottom: 0px;
+        }
+        #Sign-Up div h6{
+            color: blue;
+            text-decoration: underline;
+            margin-top: 8px;
+
+        }
+        #Sign-Up div h6:hover{
+            color: rgb(73, 123, 143);
+        }
+
+        #form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding-left: 20px;
+            padding-right: 20px;
+
+        }
+
+        #name,
+        #mail {
+            border-radius: 20px;
+            outline: none;
+            border: 2px solid black;
+        }
+
+        .box {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        #btn_con {
+
+            margin-top: 20px;
+            margin: auto;
+            margin-top: 20px;
+
+
+
+        }
+
+        #btn {
+            width: 180px;
+            height: 30px;
+            background-color: brown;
+            border: none;
+            outline: none;
+            border-radius: 20px;
+
+        }
+
+        #btn:hover {
+            background-color: rgb(255, 255, 255);
+            color: brown;
+            border: 2px solid black;
+
+        }
+
+        .other_con {
+            color: brown;
+            text-align: center;
+            /* align-content: center; */
+
+        }
+
+        .other {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            box-shadow: 20px;
+
+        }
+
+        .other img {
+            background-color: rgb(226, 248, 248);
+            border: 1px solid black;
+            box-shadow: 2px;
+            padding: 8px;
+            border-radius: 12px;
+            margin-top: -10px;
+
+            box-shadow: 2px 2px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="Sign-Up">
+        <div>
+            <h1>SIGN-UP</h1>
+            <h6>Already log in?</h6>
+        </div>
+
+        <div id="form">
+
+            <div class="box">
+
+                <label for="name">Name :</label>
+                <input type="text" name="name" id="name">
+            </div>
+            <div class="box">
+                <label for="mail">E-Mail :</label>
+                <input type="email" name="mail" id="mail">
+
+
+            </div>
+            <div id="btn_con">
+                <input type="button" id="btn" value="Submit">
+
+            </div>
+
+        </div>
+
+        <div class="other_con">
+            <h5>OR SIGN UP WITH</h5>
+
+            <div class="other">
+                <img src="google.png" alt="" height="20px">
+                <img src="icons8-facebook-48.png" alt="" height="20px">
+                <!-- <img src="" alt="" height="20px"> -->
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
